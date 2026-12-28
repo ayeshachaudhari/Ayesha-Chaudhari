@@ -95,8 +95,13 @@ Hi! I'm **Ayesha Chaudhari**, an aspiring Data Analyst passionate about transfor
 **Technologies:** SQL, Power BI, Data Visualization
 
 ---
-
-
+## 🔥 GitHub Streak
+ 
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gite-Snehal&theme=tokyonight&hide_border=true%22 />
+</p>
+----
+  
 ## 📊 GitHub Statistics
 
 ![GitHub Contribution Graph](https://ghchart.rshah.org/4472C4/ayeshachaudhari)
