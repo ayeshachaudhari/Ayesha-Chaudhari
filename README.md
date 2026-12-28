@@ -96,16 +96,17 @@ Hi! I'm **Ayesha Chaudhari**, an aspiring Data Analyst passionate about transfor
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayeshachaudhari77-svg&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
-  <img src="https://streak-stats.demolab.com/?user=ayeshachaudhari77-svg&theme=tokyonight&hide_border=true" width="48%"/>
-</p>
+![GitHub Contribution Graph](https://ghchart.rshah.org/4472C4/ayeshachaudhari)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshachaudhari77-svg&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+---
+
+### 💻 My GitHub Activity
+
+Thanks for visiting my profile! I'm continuously working on improving my coding skills and building real-world projects.
+
 
 ---
 
