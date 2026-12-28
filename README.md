@@ -102,11 +102,22 @@ Hi! I'm **Ayesha Chaudhari**, an aspiring Data Analyst passionate about transfor
 </p>
 ----
   
+
 ## 📊 GitHub Statistics
 
-![GitHub Contribution Graph](https://ghchart.rshah.org/4472C4/ayeshachaudhari)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayeshachaudhari&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=ayeshachaudhari&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshachaudhari&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
+
+## 📈 GitHub Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ayeshachaudhari&theme=tokyo-night&hide_border=true)
+
+
 
 ### 💻 My GitHub Activity
 
