@@ -85,14 +85,13 @@ Hi! I'm **Ayesha Chaudhari**, an aspiring Data Analyst passionate about transfor
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ayeshachaudhari77-svg&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="170"/>
-  <img src="https://streak-stats.demolab.com/?user=ayeshachaudhari77-svg&theme=tokyonight&hide_border=true" height="170"/>
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshachaudhari77-svg&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ayeshachaudhari&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=ayeshachaudhari&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ayeshachaudhari&layout=compact&theme=tokyonight&hide_border=true)
+
 
 ---
 
