@@ -113,13 +113,21 @@ Thanks for visiting my profile! I'm continuously working on improving my coding 
 
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayeshachaudhari)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_PROFILE_URL)
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayeshachaudhari)
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayeshachaudhari77@gmail.com)
 
 ---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ayeshachaudhari&label=Profile%20Views&color=4472C4&style=flat" />
+</p>
+
+<h3 align="center">✨ Turning Data into Meaningful Insights ✨</h3>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ayeshachaudhari&label=Profile%20Views&color=4472C4&style=flat" />
