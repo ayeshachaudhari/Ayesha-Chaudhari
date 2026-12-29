@@ -59,13 +59,6 @@ Hi! I'm **Ayesha Chaudhari**, an aspiring Data Analyst passionate about transfor
 
 ## 🚀 Featured Projects
 
-### 💰 1. SmartFinance – Personal Finance Analyzer
-
-- Analyzing personal income and expenses.
-- Tracking financial activities.
-- Generating meaningful financial insights.
-
-**Technologies:** Python, Pandas, NumPy
 
 ### 🛒 2. E-Commerce Sales Analytics
 
