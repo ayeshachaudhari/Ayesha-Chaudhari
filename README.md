@@ -60,16 +60,7 @@ Hi! I'm **Ayesha Chaudhari**, an aspiring Data Analyst passionate about transfor
 ## 🚀 Featured Projects
 
 
-### 🛒 2. E-Commerce Sales Analytics
-
-- Analyzing sales performance.
-- Identifying top-performing products.
-- Exploring business trends and patterns.
-- Generating data-driven business insights.
-
-**Technologies:** Python, Pandas, Matplotlib
-
-### 🏦 3. Banking Management System
+### 🏦 1. Banking Management System
 
 - Managing customer and account information.
 - Analyzing deposits and withdrawals.
@@ -78,7 +69,7 @@ Hi! I'm **Ayesha Chaudhari**, an aspiring Data Analyst passionate about transfor
 
 **Technologies:** MySQL, SQL, Joins, Subqueries, Aggregations
 
-### 🏨 4. Hotel Booking & Revenue Analytics
+### 🏨 2. Hotel Booking & Revenue Analytics
 
 - Analyzing hotel booking and revenue performance.
 - Tracking monthly revenue trends.
